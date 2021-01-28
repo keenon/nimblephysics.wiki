@@ -9,7 +9,7 @@ Once you've downloaded VSCode and Docker, you'll need to open up VSCode and inst
 Once that's installed, if you're on a Mac you'll need to start the Docker Mac app, in order to host the linux VM that will run your Docker instances.
 
 Now open up the `diffdart` folder in VSCode. You may see a notification in the bottom right that says "Folder contains a Dev Container configuration file. Reopen folder to develop in a container ([learn more](https://aka.ms/vscode-remote/docker))." If you do, you can simply click the "Reopen in container" button. If you don't see that, you manually boot into the container with the following:
-* Hit `ctrl`+`p` to open a command window in VSCode
+* Hit `shift`+`ctrl`+`p` to open a command window in VSCode
 * You're looking for "Remote Containers - Open in containing folder" so type as much as you need in order to get that to come up, and then click on it (or press enter)
 
 It make take a second while VSCode downloads, builds, and boots your Docker container locally. Once it's done, VSCode will automatically connect you into the Docker host and the screen will refresh and you'll have a self-contained development environment running in CentOS 7, with all the dependencies and tools pre-installed for you. Why CentOS 7? Because that's what PyPI requires we build our deployed code in in order to be compatible with as many linux distros as possible when people `pip install diffdart`. Since that's what our CI system uses, that's the development environment too to avoid confusion and pain.
