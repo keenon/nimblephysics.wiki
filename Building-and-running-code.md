@@ -28,3 +28,11 @@ Click on `unittests` to open it up. In here you should see a bunch of new folder
 Most useful tests live either in `comprensive` or `unit`. If you open those up, you'll see a long list of tests. You can right click on any of these tests and select "Run" or "Debug" from the list of options that appear.
 
 For example, try right clicking on `unittests/comprensive/test_CollideGradient` and selecting "Debug". That should compile the code (which can take a while) and then run the `test_CollideGradient.cpp` code in the VSCode debugger (which is just a nice GUI on top of `gdb`).
+
+## Building and running Python wheels:
+
+There are two ways to do this.
+
+From the CMake plugin in VSCode, you can navigate to `python/_diffdart/_diffdart` and right click and "Build". This will build ONLY the `_diffdart.so` binary, and will not package it up with Python. This is a good option if you're just trying to check if your code will compile.
+
+You can also run `$PYTHON setup.py sdist bdist_wheel` from a VSCode terminal. This will build an entire Python wheel, similar to the ones we ship to PyPI. If you then run `${PYTHON} -m auditwheel repair NAME_OF_YOUR_WHEEL_HERE`, this will bundle any dynamically linked libraries into the `_diffdart.so` library that's in your wheel (to make it portable), and then your new wheel will be exactly the same as the ones our CI system generates for PyPI. You can move this wheel around, install it, send it to friends, etc.
