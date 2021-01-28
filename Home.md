@@ -6,4 +6,6 @@ If you're reading these docs, you're probably thinking about helping out with Di
 
 [2. Building and running code](https://github.com/keenon/diffdart/wiki/2.-Building-and-running-code)
 
-3. Finding and fixing bugs
+3. How the code is organized
+
+4. Finding and fixing bugs
