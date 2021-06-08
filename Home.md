@@ -11,3 +11,5 @@ If you're reading these docs, you're probably thinking about helping out with Ni
 [3. How the code is organized](https://github.com/keenon/nimblephysics/wiki/3.-How-the-code-is-organized)
 
 [4. Finding and fixing bugs](https://github.com/keenon/nimblephysics/wiki/4.-Finding-and-fixing-bugs)
+
+[5. Adding pages to the website](https://github.com/keenon/nimblephysics/wiki/5.-Adding-pages-to-the-website)
