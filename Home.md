@@ -13,3 +13,5 @@ If you're reading these docs, you're probably thinking about helping out with Ni
 [4. Finding and fixing bugs](https://github.com/keenon/nimblephysics/wiki/4.-Finding-and-fixing-bugs)
 
 [5. Adding pages to the website](https://github.com/keenon/nimblephysics/wiki/5.-Adding-pages-to-the-website)
+
+[6. Pushing changes to Nimble](https://github.com/keenon/nimblephysics/wiki/6.-Pushing-Changes-to-Nimble)
