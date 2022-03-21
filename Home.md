@@ -15,3 +15,5 @@ If you're reading these docs, you're probably thinking about helping out with Ni
 [5. Adding pages to the website](https://github.com/keenon/nimblephysics/wiki/5.-Adding-pages-to-the-website)
 
 [6. Pushing changes to PyPI and the Website](https://github.com/nimblephysics/nimblephysics/wiki/6.-Pushing-changes-to-PyPI-and-the-Website)
+
+[7. Tips for development](https://github.com/nimblephysics/nimblephysics/wiki/7.-Tips-for-development)
